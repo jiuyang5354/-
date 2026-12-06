@@ -1,0 +1,62 @@
+export const STRINGS = {
+  zh: {
+    motto: 'ΚΑΤΑΣΤΑΣΙΣ · 服务器观象台',
+    online: '在线', offline: '离线', total: '总数',
+    servers: '台服务器', allOnline: '全部在线',
+    liveDown: '实时下行', liveUp: '实时上行', trafficTotal: '累计流量',
+    cpu: '处理器', ram: '内存', swap: '交换', disk: '硬盘',
+    down: '下行', up: '上行', month: '本月', sum: '累计',
+    uptime: '运行', load: '负载', cores: '核',
+    latency: '三网延迟', window: (h) => `近 ${h} 小时`,
+    loss: '丢包', timeout: '超时',
+    admin: '管理', back: '返回总览',
+    theme: '明暗', light: '日', dark: '夜',
+    loading: '正在展卷…', empty: '尚无服务器', needLogin: '需要登录后查看',
+    expire: '到期', daysLeft: (d) => d < 0 ? `已过期 ${-d} 天` : `余 ${d} 天`, price: '价格',
+    traffic: '流量',
+    detail: {
+      system: '系统', arch: '架构', kernel: '内核', cpuModel: '处理器', region: '地区',
+      processes: '进程', conns: '连接', agent: '探针', ip: '网络', bootAt: '开机',
+      history: '历史', range: '时间范围', cpuChart: '处理器占用', ramChart: '内存占用',
+      netChart: '网络速率', diskChart: '磁盘读写', pingChart: '延迟', lossChart: '丢包率',
+      connChart: '连接数', read: '读', write: '写', noData: '此时段暂无记录', notFound: '未找到该服务器',
+      gpu: '显卡', loadChart: '负载'
+    },
+    ranges: { '0.167': '10 分', '0.5': '30 分', '1': '1 时', '6': '6 时', '12': '12 时', '24': '1 日', '48': '2 日', '96': '4 日', '168': '7 日' },
+    ws: { live: '实时', connecting: '连接中', reconnecting: '重连中', paused: '已暂停', error: '连接中断', idle: '静止' },
+    timeoutTitle: '实时连接已暂停',
+    timeoutBody: (m) => `为节省额度，实时推送在 ${m} 分钟后自动暂停。`,
+    resume: '继续接收', stay: '保持暂停',
+    footer: '以陶土与墨线绘制'
+  },
+  en: {
+    motto: 'ΚΑΤΑΣΤΑΣΙΣ · Observatory',
+    online: 'Online', offline: 'Offline', total: 'Total',
+    servers: 'servers', allOnline: 'all online',
+    liveDown: 'Inbound', liveUp: 'Outbound', trafficTotal: 'Total traffic',
+    cpu: 'CPU', ram: 'Memory', swap: 'Swap', disk: 'Disk',
+    down: 'In', up: 'Out', month: 'Month', sum: 'Total',
+    uptime: 'Uptime', load: 'Load', cores: 'cores',
+    latency: 'Latency', window: (h) => `last ${h}h`,
+    loss: 'Loss', timeout: 'Timeout',
+    admin: 'Admin', back: 'Overview',
+    theme: 'Theme', light: 'Day', dark: 'Night',
+    loading: 'Unrolling…', empty: 'No servers yet', needLogin: 'Sign in required',
+    expire: 'Expires', daysLeft: (d) => d < 0 ? `expired ${-d}d ago` : `${d}d left`, price: 'Price',
+    traffic: 'Traffic',
+    detail: {
+      system: 'System', arch: 'Arch', kernel: 'Kernel', cpuModel: 'Processor', region: 'Region',
+      processes: 'Processes', conns: 'Connections', agent: 'Agent', ip: 'Network', bootAt: 'Booted',
+      history: 'History', range: 'Range', cpuChart: 'CPU usage', ramChart: 'Memory usage',
+      netChart: 'Network', diskChart: 'Disk I/O', pingChart: 'Latency', lossChart: 'Packet loss',
+      connChart: 'Connections', read: 'Read', write: 'Write', noData: 'No records in this range', notFound: 'Server not found',
+      gpu: 'GPU', loadChart: 'Load'
+    },
+    ranges: { '0.167': '10m', '0.5': '30m', '1': '1h', '6': '6h', '12': '12h', '24': '1d', '48': '2d', '96': '4d', '168': '7d' },
+    ws: { live: 'Live', connecting: 'Connecting', reconnecting: 'Reconnecting', paused: 'Paused', error: 'Disconnected', idle: 'Idle' },
+    timeoutTitle: 'Live updates paused',
+    timeoutBody: (m) => `To save quota, live updates pause after ${m} minutes.`,
+    resume: 'Resume', stay: 'Stay paused',
+    footer: 'Drawn in clay and ink'
+  }
+}
